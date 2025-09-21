@@ -1,0 +1,18 @@
+my-sprint-planner/
+├── app/
+│   ├── main.py           # FastAPI app entry point
+│   ├── models/           # Pydantic models and MongoDB schemas
+│   │   └── user.py
+│   ├── db/               # Database connection and utilities
+│   │   └── mongodb.py
+│   ├── routes/           # API route definitions
+│   │   └── user.py
+│   ├── services/         # Business logic and service layer
+│   │   └── user_service.py
+│   └── utils/            # Utility functions/helpers
+│       └── helpers.py
+├── tests/                # Unit and integration tests
+│   └── test_user.py
+├── requirements.txt      # Python dependencies
+├── README.md             # Project documentation
+└── .env                  # Environment variables (MongoDB URI, etc.)
